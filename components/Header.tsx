@@ -52,8 +52,8 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <Link href="/#contact" className="btn-primary hidden md:inline-flex">
-            Start a Project
+          <Link href="/hire" className="btn-primary hidden md:inline-flex">
+            Hire a Developer
           </Link>
           <button
             type="button"

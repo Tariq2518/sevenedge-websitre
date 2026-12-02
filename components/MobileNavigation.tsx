@@ -4,7 +4,6 @@ import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { X } from "lucide-react";
 import { navItems } from "@/data/navigation";
-import { mailtoLink } from "@/lib/site-config";
 
 interface MobileNavigationProps {
   open: boolean;
@@ -76,9 +75,9 @@ export default function MobileNavigation({ open, onClose, id }: MobileNavigation
               {item.label}
             </Link>
           ))}
-          <a href={mailtoLink} onClick={onClose} className="btn-primary mt-3 w-full">
-            Start a Project
-          </a>
+          <Link href="/hire" onClick={onClose} className="btn-primary mt-3 w-full">
+            Hire a Developer
+          </Link>
         </nav>
       </div>
     </div>

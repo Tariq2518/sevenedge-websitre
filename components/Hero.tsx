@@ -76,10 +76,10 @@ export default function Hero() {
             Get the apps on Google Play
           </a>
           <Link
-            href="/#contact"
+            href="/hire"
             className="btn-secondary min-h-[52px] px-6 transition-transform active:scale-[0.98]"
           >
-            Start a client project
+            Hire a developer
           </Link>
         </div>
       </div>

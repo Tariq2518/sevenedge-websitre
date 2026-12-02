@@ -14,5 +14,6 @@ export const navItems: NavItem[] = [
   { label: "Apps", href: "/#apps" },
   { label: "About", href: "/#about" },
   { label: "FAQ", href: "/faq" },
+  { label: "Hire", href: "/hire" },
   { label: "Contact", href: "/#contact" },
 ];

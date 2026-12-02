@@ -39,7 +39,11 @@ export async function onRequestPost({ request, env }) {
   const name = String(data.name ?? "").trim();
   const email = String(data.email ?? "").trim();
   const message = String(data.message ?? "").trim();
-  const service = String(data.service ?? "Not specified").trim();
+  const service = String(data.service ?? "Not specified").trim().slice(0, 80);
+  const isHire = data.kind === "hire";
+  const budget = String(data.budget ?? "").trim().slice(0, 40);
+  const timeline = String(data.timeline ?? "").trim().slice(0, 40);
+  const link = String(data.link ?? "").trim().slice(0, 300);
 
   const errors = {};
   if (name.length < 2) errors.name = "Name is required.";
@@ -67,8 +71,21 @@ export async function onRequestPost({ request, env }) {
         from: `${SITE_NAME} <${fromEmail}>`,
         to: [toEmail],
         reply_to: email,
-        subject: `New project inquiry — ${service}`,
-        text: `Name: ${name}\nEmail: ${email}\nService: ${service}\n\n${message}`,
+        subject: isHire
+          ? `Hire request: ${service}${budget ? ` (${budget})` : ""}`
+          : `New project inquiry: ${service}`,
+        text: [
+          `Name: ${name}`,
+          `Email: ${email}`,
+          `${isHire ? "Project type" : "Service"}: ${service}`,
+          budget ? `Budget: ${budget}` : null,
+          timeline ? `Timeline: ${timeline}` : null,
+          link ? `Link: ${link}` : null,
+          "",
+          message.slice(0, 5000),
+        ]
+          .filter((l) => l !== null)
+          .join("\n"),
       }),
     });
 
