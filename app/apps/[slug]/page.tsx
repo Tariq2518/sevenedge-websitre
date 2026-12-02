@@ -29,7 +29,7 @@ export async function generateMetadata({
 
   return {
     title,
-    description: app.shortDescription,
+    description: app.seoDescription ?? app.shortDescription,
     keywords: [
       app.name,
       `${app.name} app`,
@@ -91,7 +91,7 @@ export default async function AppDetailPage({
         ...(app.features?.length ? { featureList: app.features } : {}),
         downloadUrl: app.playStoreUrl,
         installUrl: app.playStoreUrl,
-        sameAs: [app.playStoreUrl],
+        sameAs: [app.playStoreUrl, ...(app.website ? [app.website] : [])],
         offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
         author: { "@id": `${siteConfig.url}/#organization` },
         publisher: {
@@ -155,6 +155,14 @@ export default async function AppDetailPage({
           </p>
           <div className="mt-1 flex flex-col gap-3 sm:flex-row sm:items-center">
             <PlayStoreButton href={app.playStoreUrl} appName={app.name} />
+            {app.website && (
+              <a
+                href={app.website}
+                className="text-sm font-medium text-brand hover:underline"
+              >
+                {app.name.split(/[:\-]/)[0].trim()} website
+              </a>
+            )}
             {app.privacyPolicyUrl && (
               <a
                 href={app.privacyPolicyUrl}

@@ -23,6 +23,10 @@ export interface PlayStoreApp {
   playStoreUrl: string;
   /** The app's own published privacy policy (on Google Play). */
   privacyPolicyUrl?: string;
+  /** The app's own single-app website (subdomain). */
+  website?: string;
+  /** Longer, keyword-rich meta description for the app page. */
+  seoDescription?: string;
   /** App type / Google Play category. */
   category: string;
   /** Local screenshot paths under /public. Optional. */
@@ -41,6 +45,9 @@ function shots(slug: string, count: number): string[] {
 export const apps: PlayStoreApp[] = [
   {
     id: "deleted-photo-video-recovery",
+    website: "https://datarecovery.sevenedge.app",
+    seoDescription:
+      "Free Android app to recover deleted photos, videos, audio and documents. Deep scan your phone, preview files and restore them, no root needed for a standard scan.",
     name: "Deleted Photo Video Recovery",
     packageId: "edgerecoveryapp.recoverdata.datarecoveryapp",
     category: "Tools",
@@ -65,6 +72,9 @@ export const apps: PlayStoreApp[] = [
   },
   {
     id: "status-saver-wa",
+    website: "https://statussaver.sevenedge.app",
+    seoDescription:
+      "Free status saver for Android: save WhatsApp and WhatsApp Business status photos and videos you have viewed, then share or repost them in a tap.",
     name: "Status Saver WA: Video Save",
     packageId: "sevenedge.edgestatussaver.whatsappstatussaver",
     category: "Tools",
@@ -89,6 +99,9 @@ export const apps: PlayStoreApp[] = [
   },
   {
     id: "video-downloader-player",
+    website: "https://videodownloader.sevenedge.app",
+    seoDescription:
+      "Free video downloader for Android with a built-in browser: save videos in the quality you choose, manage downloads and watch offline in the built-in player.",
     name: "Video Downloader and Player",
     packageId: "sevenedge.videosaver.videodownloaderapp",
     category: "Video Players & Editors",
@@ -113,6 +126,9 @@ export const apps: PlayStoreApp[] = [
   },
   {
     id: "screen-mirroring-cast-to-tv",
+    website: "https://screenmirroring.sevenedge.app",
+    seoDescription:
+      "Free screen mirroring app for Android: mirror your phone to a smart TV or cast photos, videos and music over Wi-Fi to Miracast and DLNA devices.",
     name: "Screen Mirroring Cast To TV",
     packageId: "miracast.screenmirroring.screencasting",
     category: "Tools",
@@ -137,7 +153,10 @@ export const apps: PlayStoreApp[] = [
   },
   {
     id: "pdf-reader-editor-scanner",
-    name: "PDF Reader: Edit & Scan",
+    website: "https://documentreader.sevenedge.app",
+    seoDescription:
+      "Free document reader and PDF editor for Android: read PDF, Word, Excel and PowerPoint, edit and sign PDFs, scan to PDF, convert and merge, all offline.",
+    name: "Document Reader: PDF Editor",
     packageId: "com.sevenedge.pdfreader.docscanner.fileconverter",
     category: "Productivity",
     shortDescription:
@@ -161,6 +180,9 @@ export const apps: PlayStoreApp[] = [
   },
   {
     id: "pdf-reader-document-viewer",
+    website: "https://pdfviewer.sevenedge.app",
+    seoDescription:
+      "Free, lightweight PDF reader and document viewer for Android. Open PDF, Word, Excel, PowerPoint and TXT files offline, search inside PDFs and manage files.",
     name: "PDF Reader: Document Viewer",
     packageId:
       "com.sevenedge.all.documentreader.and.pdfviewer.documents.app.filereader",
@@ -186,6 +208,9 @@ export const apps: PlayStoreApp[] = [
   },
   {
     id: "file-recovery-data-restore",
+    website: "https://filerecovery.sevenedge.app",
+    seoDescription:
+      "Free file recovery app for Android: restore deleted photos, videos, audio and documents without root, hide private files in an encrypted vault and lock apps.",
     name: "File Recovery: Data Restore",
     packageId: "com.sevenedge.easyrecovery.datarecovery.recoverfiles",
     category: "Tools",
@@ -210,6 +235,9 @@ export const apps: PlayStoreApp[] = [
   },
   {
     id: "animal-ringtones-wallpapers",
+    website: "https://animalringtones.sevenedge.app",
+    seoDescription:
+      "Free animal ringtones and HD animal wallpapers for Android. Set real animal sounds as your ringtone, notification or alarm, across 9 animal categories.",
     name: "Animal Ringtones & Wallpapers",
     packageId: "com.sevenedge.animalringtone.wallpaper.animalsounds",
     category: "Entertainment",
@@ -234,6 +262,9 @@ export const apps: PlayStoreApp[] = [
   },
   {
     id: "voice-changer-voice-effects",
+    website: "https://voicechanger.sevenedge.app",
+    seoDescription:
+      "Free voice changer for Android with 28 voice effects: robot, chipmunk, monster, male to female and more. Record or import audio, share clips, works offline.",
     name: "Voice Changer - Voice Effects",
     packageId: "com.sevenedge.voicechanger.soundeffects",
     category: "Entertainment",

@@ -10,7 +10,7 @@ export const siteConfig = {
   shortName: "7edge",
   tagline: "Building useful digital products for everyday life.",
   description:
-    "7edge Apps is an independent software studio established in 2022, building practical Android applications, modern websites, and thoughtfully designed digital experiences.",
+    "7edge Apps (Seven Edge) is an independent Android app studio founded in 2022: free apps for PDF and documents, video, file recovery, screen mirroring and more, plus app development you can hire.",
   foundingYear: 2022,
   email: "7edgetechnologies@gmail.com",
   /** Subject pre-filled on the "Send an Email" buttons. */

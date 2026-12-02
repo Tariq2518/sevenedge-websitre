@@ -23,7 +23,7 @@ const bricolage = Bricolage_Grotesque({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "7edge Apps — Mobile Apps, Web Development and UI Design",
+    default: "7edge Apps (Seven Edge): Free Android Apps and App Development",
     template: "%s — 7edge Apps",
   },
   description: siteConfig.description,
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: siteConfig.name,
-    title: "7edge Apps — Mobile Apps, Web Development and UI Design",
+    title: "7edge Apps (Seven Edge): Free Android Apps and App Development",
     description: siteConfig.description,
     url: siteConfig.url,
     locale: "en_US",
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "7edge Apps — Mobile Apps, Web Development and UI Design",
+    title: "7edge Apps (Seven Edge): Free Android Apps and App Development",
     description: siteConfig.description,
     images: ["/og.png"],
   },
