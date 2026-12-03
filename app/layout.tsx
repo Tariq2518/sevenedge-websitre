@@ -124,7 +124,10 @@ const siteJsonLd = {
         email: siteConfig.email,
         availableLanguage: ["English"],
       },
-      sameAs: [siteConfig.playStoreDeveloperUrl],
+      sameAs: [
+        siteConfig.playStoreDeveloperUrl,
+        ...siteConfig.social.map((s) => s.url),
+      ],
       knowsAbout: services.map((s) => s.title),
       founder: { "@id": `${siteConfig.url}/#founder` },
     },

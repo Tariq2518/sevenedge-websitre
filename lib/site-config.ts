@@ -18,6 +18,14 @@ export const siteConfig = {
   /** Public Google Play developer profile. */
   playStoreDeveloperUrl:
     "https://play.google.com/store/apps/dev?id=7291930717928398074",
+  /** Official 7edge Apps social profiles: footer icons and schema.org sameAs. */
+  social: [
+    { name: "Facebook", url: "https://www.facebook.com/7edgeapps" },
+    { name: "Instagram", url: "https://www.instagram.com/7edgeapps" },
+    { name: "X", url: "https://x.com/7edgeApps" },
+    { name: "TikTok", url: "https://www.tiktok.com/@7edge.apps" },
+    { name: "YouTube", url: "https://www.youtube.com/@7edgeapps" },
+  ],
   /** Founder: shown in the Founder section and as schema.org Person. */
   founder: {
     name: "Tariq Hussain",

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Logo from "./Logo";
+import SocialLinks from "./SocialLinks";
 import { navItems } from "@/data/navigation";
 import { siteConfig, mailtoLink } from "@/lib/site-config";
 
@@ -14,6 +15,7 @@ export default function Footer() {
           <p className="text-sm leading-relaxed text-content-secondary">
             Independent digital products, built with care since {siteConfig.foundingYear}.
           </p>
+          <SocialLinks />
         </div>
 
         <nav aria-label="Footer">
