@@ -219,10 +219,10 @@ export default function PrivacyPage() {
             {publishedApps.map((app) => (
               <li key={app.id}>
                 {app.privacyPolicyUrl ? (
+                  // Policies hosted on this site are reached through the app's own page only.
                   <a
-                    href={app.privacyPolicyUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href={app.privacyPolicyUrl.startsWith("/") ? `/apps/${app.id}` : app.privacyPolicyUrl}
+                    {...(app.privacyPolicyUrl.startsWith("/") ? {} : { target: "_blank", rel: "noopener noreferrer" })}
                     className="text-content-primary hover:text-brand hover:underline"
                   >
                     {app.name}

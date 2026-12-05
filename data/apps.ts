@@ -27,6 +27,8 @@ export interface PlayStoreApp {
   website?: string;
   /** Longer, keyword-rich meta description for the app page. */
   seoDescription?: string;
+  /** The app's own terms of use, when it has them. */
+  termsUrl?: string;
   /** App type / Google Play category. */
   category: string;
   /** Local screenshot paths under /public. Optional. */
@@ -287,6 +289,31 @@ export const apps: PlayStoreApp[] = [
     ],
     featured: false,
     status: "published",
+  },
+  {
+    id: "steprush",
+    name: "StepRush: Step Counter & Race",
+    packageId: "com.sevenedge.steprush.pedometer.stepcount",
+    category: "Health & Fitness",
+    shortDescription:
+      "A step counter with a daily walking race inside. Race 11 walkers at your pace, use power-ups and climb weekly leagues.",
+    longDescription:
+      "StepRush counts your steps all day with your phone's step sensor, even with the screen off, and no account is needed. Sign in to join a fresh 24-hour race against 11 walkers matched to your pace, earn Rocket Boots, Water Balloons, Umbrellas and Mystery Boxes as you walk, and climb from Bronze to Diamond in the weekly leagues. Collect mascots and badges, style your racer with sneakers and caps, and race your friends with a code.",
+    icon: "/apps/steprush/icon.png",
+    playStoreUrl:
+      "https://play.google.com/store/apps/details?id=com.sevenedge.steprush.pedometer.stepcount",
+    privacyPolicyUrl: "/steprush/privacy",
+    termsUrl: "/steprush/terms",
+    screenshots: shots("steprush", 8),
+    features: [
+      "Counts steps all day, even with the screen off",
+      "A daily race against 11 walkers at your pace",
+      "Power-ups: Rocket Boots, Water Balloons, Umbrellas and Mystery Boxes",
+      "Weekly leagues from Bronze to Diamond",
+      "Mascots, badges, history and friend races",
+    ],
+    featured: false,
+    status: "coming-soon", // flip to "published" on the day StepRush goes live on Play
   },
 ];
 

@@ -166,11 +166,23 @@ export default async function AppDetailPage({
             {app.privacyPolicyUrl && (
               <a
                 href={app.privacyPolicyUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                {...(app.privacyPolicyUrl.startsWith("/")
+                  ? { rel: "nofollow" }
+                  : { target: "_blank", rel: "noopener noreferrer" })}
                 className="text-sm font-medium text-content-secondary hover:text-brand hover:underline"
               >
                 App privacy policy
+              </a>
+            )}
+            {app.termsUrl && (
+              <a
+                href={app.termsUrl}
+                {...(app.termsUrl.startsWith("/")
+                  ? { rel: "nofollow" }
+                  : { target: "_blank", rel: "noopener noreferrer" })}
+                className="text-sm font-medium text-content-secondary hover:text-brand hover:underline"
+              >
+                Terms of use
               </a>
             )}
           </div>
