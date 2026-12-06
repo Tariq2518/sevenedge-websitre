@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
-const EFFECTIVE_DATE = "November 20, 2026";
+const EFFECTIVE_DATE = "December 6, 2026";
 
 export default function StepRushTerms() {
   return (
@@ -70,8 +70,9 @@ export default function StepRushTerms() {
         <p className="mt-3">
           Coins, race items, mascots, sneakers and badges are virtual items inside the game. They
           have no cash value, can&rsquo;t be exchanged for money and can&rsquo;t be transferred.
-          We may rebalance prices, rewards and race rules to keep the game fair. Ghost walkers may
-          fill empty race seats; they replay a past walker&rsquo;s pace.
+          We may rebalance prices, rewards and race rules to keep the game fair. Daily races run
+          from midnight to midnight in your time zone. When not enough walkers are online, some
+          race seats are filled by computer-run racers.
         </p>
       </Section>
 
